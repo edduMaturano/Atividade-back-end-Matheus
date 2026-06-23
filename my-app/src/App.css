@@ -1,0 +1,302 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #0d3b1e;
+  color: #f0e6c8;
+  min-height: 100vh;
+}
+
+/* === HEADER === */
+.header-personalizado {
+  background: #0a0a0a;
+  border-bottom: 2px solid #c9a227;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-personalizado h1 {
+  margin: 0;
+  color: #c9a227;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.header-personalizado nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+}
+
+.header-personalizado nav a {
+  color: #f0e6c8;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.header-personalizado nav a:hover {
+  color: #c9a227;
+}
+
+/* === HOME === */
+.pagina-home {
+  max-width: 800px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 24px;
+}
+
+.home-subtitulo {
+  font-size: 1.2rem;
+  opacity: 0.8;
+  margin-bottom: 40px;
+}
+
+.home-jogos {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.card-jogo {
+  background: rgba(0, 0, 0, 0.4);
+  border: 2px solid #c9a227;
+  border-radius: 16px;
+  padding: 32px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.card-jogo__icone {
+  font-size: 4rem;
+  color: #c9a227;
+}
+
+.card-jogo h3 {
+  margin: 0;
+  color: #c9a227;
+  font-size: 1.3rem;
+}
+
+.card-jogo p {
+  margin: 0;
+  opacity: 0.8;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* === TITULO SECAO === */
+.titulo-secao {
+  color: #c9a227;
+  text-align: center;
+  font-size: 1.8rem;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+/* === PAGINA JOGO === */
+.pagina-jogo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+/* === PLACAR === */
+.placar-mesa {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid #c9a227;
+  border-radius: 10px;
+  padding: 16px 32px;
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.placar-mesa p {
+  margin: 0;
+  color: #f0e6c8;
+}
+
+.placar-mesa strong {
+  color: #c9a227;
+  font-size: 1.3rem;
+}
+
+/* === MAO JOGADOR === */
+.mao-jogador {
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  padding: 16px;
+  border: 1px solid rgba(201, 162, 39, 0.3);
+}
+
+.mao-jogador h3 {
+  margin: 0 0 12px;
+  color: #c9a227;
+  font-size: 1rem;
+}
+
+.linha-cartas {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-height: 90px;
+}
+
+/* === CARTA === */
+.carta {
+  width: 64px;
+  height: 90px;
+  border: 2px solid #bbb;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 6px;
+  background: #fff;
+  color: #1a1a1a;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.carta--vermelha {
+  color: #c0392b;
+}
+
+.carta--oculta {
+  background: repeating-linear-gradient(
+    45deg,
+    #1a237e,
+    #1a237e 5px,
+    #283593 5px,
+    #283593 10px
+  );
+  border-color: #1a237e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 1.5rem;
+}
+
+.carta__naipe {
+  align-self: flex-end;
+  font-size: 1.1rem;
+}
+
+/* === AREA JOGO === */
+.area-jogo {
+  text-align: center;
+  padding: 8px;
+}
+
+.status-jogo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 12px 28px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.status-jogo--aguardando { color: #f0e6c8; }
+.status-jogo--jogando    { color: #4ade80; }
+.status-jogo--jogador_venceu { color: #fbbf24; background: rgba(251, 191, 36, 0.15); }
+.status-jogo--dealer_venceu  { color: #f87171; background: rgba(248, 113, 113, 0.15); }
+.status-jogo--empate         { color: #60a5fa; background: rgba(96, 165, 250, 0.15); }
+.status-jogo--bust           { color: #f87171; background: rgba(248, 113, 113, 0.15); }
+
+/* === PAINEL CONTROLES === */
+.painel-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* === BOTAO ACAO === */
+.botao-acao {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: Georgia, serif;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+.botao-acao--primario {
+  background: #16a34a;
+  color: #fff;
+}
+
+.botao-acao--primario:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.4);
+}
+
+.botao-acao--secundario {
+  background: #6b7280;
+  color: #fff;
+}
+
+.botao-acao--secundario:hover {
+  background: #4b5563;
+  transform: translateY(-2px);
+}
+
+.botao-acao--perigo {
+  background: #dc2626;
+  color: #fff;
+}
+
+.botao-acao--perigo:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 640px) {
+  .header-personalizado {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .pagina-jogo {
+    padding: 12px;
+  }
+
+  .botao-acao {
+    width: 100%;
+  }
+
+  .carta {
+    width: 52px;
+    height: 74px;
+    font-size: 0.85rem;
+  }
+}
