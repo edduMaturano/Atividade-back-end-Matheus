@@ -8,6 +8,7 @@ function HeaderPersonalizado() {
         <ul>
           <li><Link to="/">Lobby</Link></li>
           <li><Link to="/jogo">Blackjack</Link></li>
+          <li><Link to="/ranking">Ranking</Link></li>
         </ul>
       </nav>
     </header>
